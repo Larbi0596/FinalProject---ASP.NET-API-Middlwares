@@ -1,0 +1,81 @@
+### Missing token (should return 401)
+GET http://localhost:5166/users
+Accept: application/json
+
+
+### Invalid token (should return 401)
+GET http://localhost:5166/users
+Accept: application/json
+Authorization: Bearer WRONG_TOKEN
+
+
+### Valid token - get all users
+GET http://localhost:5166/users
+Accept: application/json
+Authorization: Bearer VALID_TOKEN
+
+
+### Valid token - get one user
+GET http://localhost:5166/users/1
+Accept: application/json
+Authorization: Bearer VALID_TOKEN
+
+
+### Valid token - get non-existent user (404)
+GET http://localhost:5166/users/999
+Accept: application/json
+Authorization: Bearer VALID_TOKEN
+
+
+### Create a valid user
+POST http://localhost:5166/users
+Content-Type: application/json
+Authorization: Bearer VALID_TOKEN
+
+{
+  "username": "charlie",
+  "userAge": 29
+}
+
+
+### Create invalid user (missing username)
+POST http://localhost:5166/users
+Content-Type: application/json
+Authorization: Bearer VALID_TOKEN
+
+{
+  "username": "",
+  "userAge": 20
+}
+
+
+### Update existing user
+PUT http://localhost:5166/users/2
+Content-Type: application/json
+Authorization: Bearer VALID_TOKEN
+
+{
+  "username": "bob",
+  "userAge": 40
+}
+
+
+### Update non-existent user
+PUT http://localhost:5166/users/999
+Content-Type: application/json
+Authorization: Bearer VALID_TOKEN
+
+{
+  "username": "ghost",
+  "userAge": 50
+}
+
+
+### Delete existing user
+DELETE http://localhost:5166/users/1
+Authorization: Bearer VALID_TOKEN
+
+
+### Delete non-existent user
+DELETE http://localhost:5166/users/999
+Authorization: Bearer VALID_TOKEN

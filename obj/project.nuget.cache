@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "LszOEw08ph4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\14383\\Desktop\\FinalApiAssignment\\FinalApiAssigment.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\14383\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.10\\microsoft.aspnetcore.openapi.9.0.10.nupkg.sha512",
+    "C:\\Users\\14383\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
